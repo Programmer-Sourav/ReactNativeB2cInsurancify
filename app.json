@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Brisk Insurance",
+    "slug": "brisk-whitelabel-native",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": { "bundleIdentifier": "com.brisk.default" },
+    "android": { "package": "com.brisk.default" },
+    "extra": {
+      "tenantKey": "default",
+      "apiBaseUrl": "http://localhost:4000"
+    }
+  }
+}
